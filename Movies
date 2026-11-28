@@ -90,7 +90,7 @@ https://stream.playcdn.de/playlist/b31ebbb8d06d6214a9f1b68086fec248/1/0.m3u8?x=1
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/478da76f838f17146640d586781fd451/1/0.m3u8?x=1
-#EXTINF:-1 tvg-id="" tvg-name="Steps (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-steps-2026-lk21.jpg" group-title="2026",Steps (2026) [BG]
+#EXTINF:-1 tvg-id="" tvg-name="Steps (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-steps-2026-lk21.jpg" group-title="Anime",Steps (2026) [BG]
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/5aa5c609192111daa892b4ea10b6a09b/1/0.m3u8?x=1
@@ -291,7 +291,7 @@ https://stream.playcdn.de/playlist/4113d238fb1383b85c9befeaf9732860/1/0.m3u8?x=1
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/f8b48f2177e9984f44d6ba4186685ee7/1/0.m3u8?x=1
-#EXTINF:-1 tvg-id="" tvg-name="All Wishes Come True! (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-all-wishes-come-true-2026-lk21.jpg" group-title="2026",All Wishes Come True! (2026) [BG]
+#EXTINF:-1 tvg-id="" tvg-name="All Wishes Come True! (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-all-wishes-come-true-2026-lk21.jpg" group-title="Anime",All Wishes Come True! (2026) [BG]
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/a919af83118bf65d8b022783145628ab/1/0.m3u8?x=1
@@ -375,7 +375,7 @@ https://stream.playcdn.de/playlist/5dceebe09914a7f02756522d32dde8c3/1/0.m3u8?x=1
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/5a29d0d804f4b155cd5301ecfd41f8d4/1/0.m3u8?x=1
-#EXTINF:-1 tvg-id="" tvg-name="Musk (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-musk-2026-lk21.jpg" group-title="2026",Musk (2026) [BG]
+#EXTINF:-1 tvg-id="" tvg-name="Musk (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-musk-2026-lk21.jpg" group-title="Anime",Musk (2026) [BG]
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/8bd20eec297eaba71a048db71685c130/1/0.m3u8?x=1
@@ -491,7 +491,7 @@ https://stream.playcdn.de/playlist/c5a207537ba26537783bb667a3f7f7e5/1/0.m3u8?x=1
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/ffc72fcc3d632d41980d80f02b5a029b/1/0.m3u8?x=1
-#EXTINF:-1 tvg-id="" tvg-name="Forgotten Island (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-forgotten-island-2026-lk21.jpg" group-title="2026",Forgotten Island (2026) [BG]
+#EXTINF:-1 tvg-id="" tvg-name="Forgotten Island (2026)" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-forgotten-island-2026-lk21.jpg" group-title="Anime",Forgotten Island (2026) [BG]
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://stream.playcdn.de/playlist/374a285d4ad8f04c8fe8341e7d83331d/1/0.m3u8?x=1
